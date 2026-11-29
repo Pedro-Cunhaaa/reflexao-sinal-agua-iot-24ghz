@@ -1,0 +1,20 @@
+{
+    "n_alturas": 51,
+    "d_m": 1.5,
+    "dois_raios": {
+        "gamma": 0.13,
+        "p0_dbm": -73.7,
+        "rmse_db": 4.64
+    },
+    "reta": {
+        "inclinacao_db_por_m": 17.31,
+        "intercepto_dbm": -81.55,
+        "rmse_db": 3.93
+    },
+    "rmse_sem_modelo_db": 4.68,
+    "alturas": [
+        0.2,
+        0.7
+    ],
+    "alturas_com_menos_de_3_reps": []
+}
